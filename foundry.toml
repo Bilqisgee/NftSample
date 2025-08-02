@@ -1,0 +1,12 @@
+[profile.default]
+src = "src"
+script = "script"
+test = "test"
+out = "out"
+dotenv = ".env"
+ffi = true
+libs = ["lib"]
+remappingd = ["@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/"]
+fs_permissions =  [{access = "read", path = "./img/" }]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
